@@ -33,7 +33,7 @@ export default function Navbar({ activeSection, onNavigate }) {
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled || mobileOpen
           ? 'bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200/80'
-          : 'bg-slate-950/45 backdrop-blur-md border-b border-white/10'
+          : 'bg-slate-950/55 backdrop-blur-md border-b border-white/10'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -45,38 +45,25 @@ export default function Navbar({ activeSection, onNavigate }) {
               e.preventDefault();
               handleLinkClick('home');
             }}
-            className="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 rounded-lg"
+            className="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 rounded-lg"
           >
-            <div className="h-10 w-10 rounded-xl bg-gradient-to-br from-blue-600 to-blue-700 flex items-center justify-center shadow-md shadow-blue-600/25 group-hover:scale-105 transition-transform">
-              <svg
-                viewBox="0 0 32 32"
-                fill="none"
-                className="w-6 h-6 text-white"
-                aria-hidden="true"
-              >
-                <path
-                  d="M7 8l9 17L25 8"
-                  stroke="currentColor"
-                  strokeWidth="2.8"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </svg>
+            <div className="h-11 w-11 rounded-full bg-gradient-to-br from-orange-500 to-red-600 flex items-center justify-center shadow-md shadow-orange-600/25 border-2 border-white/90 group-hover:scale-105 transition-transform shrink-0">
+              <span className="text-white font-extrabold text-sm tracking-tighter">RS</span>
             </div>
             <div className="flex flex-col">
               <span
-                className={`text-base sm:text-lg font-bold tracking-tight leading-none transition-colors ${
+                className={`text-sm sm:text-base font-extrabold tracking-tight leading-none transition-colors ${
                   isScrolled || mobileOpen ? 'text-slate-900' : 'text-white'
                 }`}
               >
-                {companyInfo.shortName}
+                {companyInfo.name}
               </span>
               <span
-                className={`text-[11px] font-medium tracking-wider uppercase mt-0.5 transition-colors ${
-                  isScrolled || mobileOpen ? 'text-slate-500' : 'text-slate-300'
+                className={`text-[11px] font-medium tracking-wide mt-1 transition-colors ${
+                  isScrolled || mobileOpen ? 'text-orange-600' : 'text-amber-300'
                 }`}
               >
-                Garments &amp; Apparel
+                {companyInfo.arabicName} • {companyInfo.tagline}
               </span>
             </div>
           </a>
@@ -97,7 +84,7 @@ export default function Navbar({ activeSection, onNavigate }) {
                   className={`relative px-3.5 py-2 text-sm font-medium rounded-lg transition-all ${
                     isScrolled
                       ? isActive
-                        ? 'text-blue-700 bg-blue-50/90 font-semibold'
+                        ? 'text-orange-700 bg-orange-50 font-semibold'
                         : 'text-slate-700 hover:text-slate-950 hover:bg-slate-100/80'
                       : isActive
                         ? 'text-white bg-white/15 font-semibold'
@@ -108,7 +95,7 @@ export default function Navbar({ activeSection, onNavigate }) {
                   {isActive && (
                     <span
                       className={`absolute bottom-1 left-3.5 right-3.5 h-0.5 rounded-full ${
-                        isScrolled ? 'bg-blue-600' : 'bg-amber-400'
+                        isScrolled ? 'bg-orange-600' : 'bg-amber-400'
                       }`}
                     />
                   )}
@@ -125,7 +112,7 @@ export default function Navbar({ activeSection, onNavigate }) {
                 e.preventDefault();
                 handleLinkClick('contact');
               }}
-              className="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-blue-600 text-white text-sm font-semibold hover:bg-blue-700 shadow-md shadow-blue-600/20 hover:shadow-lg hover:shadow-blue-600/30 transition-all"
+              className="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-orange-600 text-white text-sm font-semibold hover:bg-orange-700 shadow-md shadow-orange-600/20 hover:shadow-lg hover:shadow-orange-600/30 transition-all"
             >
               <span>Contact Us</span>
               <ArrowRight className="w-4 h-4" />
@@ -170,12 +157,12 @@ export default function Navbar({ activeSection, onNavigate }) {
                 aria-current={isActive ? 'page' : undefined}
                 className={`flex items-center justify-between px-4 py-3 rounded-xl text-base font-medium transition-colors ${
                   isActive
-                    ? 'bg-blue-50 text-blue-700 font-semibold'
+                    ? 'bg-orange-50 text-orange-700 font-semibold'
                     : 'text-slate-700 hover:bg-slate-50 hover:text-slate-950'
                 }`}
               >
                 <span>{link.label}</span>
-                {isActive && <span className="w-2 h-2 rounded-full bg-blue-600" />}
+                {isActive && <span className="w-2 h-2 rounded-full bg-orange-600" />}
               </a>
             );
           })}
@@ -186,7 +173,7 @@ export default function Navbar({ activeSection, onNavigate }) {
                 e.preventDefault();
                 handleLinkClick('contact');
               }}
-              className="flex items-center justify-center gap-2 w-full px-5 py-3 rounded-xl bg-blue-600 text-white font-semibold hover:bg-blue-700 transition-colors"
+              className="flex items-center justify-center gap-2 w-full px-5 py-3 rounded-xl bg-orange-600 text-white font-semibold hover:bg-orange-700 transition-colors"
             >
               <span>Contact Us</span>
               <ArrowRight className="w-4 h-4" />

@@ -16,7 +16,7 @@ function StatCounter({ stat, animate }) {
   return (
     <div className="p-6 sm:p-8 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm text-center hover:bg-white/10 transition-colors">
       <div className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">
-        {count}
+        {count.toLocaleString()}
         <span className="text-amber-400">{stat.suffix}</span>
       </div>
       <p className="mt-2 text-xs sm:text-sm font-medium text-slate-300">
@@ -31,10 +31,9 @@ export default function WhyChooseUs() {
 
   return (
     <section className="py-20 lg:py-28 bg-slate-950 text-white relative overflow-hidden">
-      {/* Subtle architectural background glow */}
       <div
         aria-hidden="true"
-        className="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-blue-600/15 blur-3xl pointer-events-none"
+        className="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-orange-600/15 blur-3xl pointer-events-none"
       />
       <div
         aria-hidden="true"
@@ -49,7 +48,7 @@ export default function WhyChooseUs() {
           dark
         />
 
-        {/* Animated Key Statistics */}
+        {/* Animated Key Statistics from Company Profile */}
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mb-14 lg:mb-16">
           {whyChooseUsData.stats.map((stat, idx) => (
             <StatCounter key={idx} stat={stat} animate={isVisible} />
@@ -58,18 +57,17 @@ export default function WhyChooseUs() {
 
         {/* Company Strengths Grid */}
         <div
-          className={`grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 ${
-            isVisible ? 'reveal-visible' : 'reveal-hidden'
-          }`}
+          className={`grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 ${isVisible ? 'reveal-visible' : 'reveal-hidden'
+            }`}
         >
           {whyChooseUsData.strengths.map((item, idx) => {
             const IconComponent = iconMap[item.icon] || Award;
             return (
               <div
                 key={idx}
-                className="p-6 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-blue-500/50 transition-all duration-300"
+                className="p-6 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-orange-500/50 transition-all duration-300"
               >
-                <div className="w-11 h-11 rounded-xl bg-blue-600/20 text-blue-400 border border-blue-500/30 flex items-center justify-center mb-4">
+                <div className="w-11 h-11 rounded-xl bg-orange-600/20 text-orange-400 border border-orange-500/30 flex items-center justify-center mb-4">
                   <IconComponent className="w-5 h-5" />
                 </div>
                 <h3 className="text-lg font-bold text-white mb-2">

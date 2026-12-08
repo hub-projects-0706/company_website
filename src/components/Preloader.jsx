@@ -21,33 +21,24 @@ export default function Preloader() {
   return (
     <div
       aria-hidden="true"
-      className={`fixed inset-0 z-[100] flex flex-col items-center justify-center bg-slate-950 transition-opacity duration-500 ${
-        phase === 'fading' ? 'opacity-0 pointer-events-none' : 'opacity-100'
-      }`}
+      className={`fixed inset-0 z-[100] flex flex-col items-center justify-center bg-slate-950 transition-opacity duration-500 ${phase === 'fading' ? 'opacity-0 pointer-events-none' : 'opacity-100'
+        }`}
     >
-      <div className="flex items-center gap-3 mb-5">
-        <div className="h-10 w-10 rounded-lg bg-blue-600 flex items-center justify-center shadow-lg shadow-blue-600/30 animate-pulse">
-          <svg
-            viewBox="0 0 32 32"
-            fill="none"
-            className="w-6 h-6 text-white"
-            aria-hidden="true"
-          >
-            <path
-              d="M7 8l9 17L25 8"
-              stroke="currentColor"
-              strokeWidth="2.8"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-          </svg>
+      <div className="flex items-center gap-3.5 mb-5">
+        <div className="h-12 w-12 rounded-full bg-gradient-to-br from-orange-500 to-red-600 flex items-center justify-center shadow-lg shadow-orange-600/30 border-2 border-white/80 animate-pulse">
+          <span className="text-white font-extrabold text-sm tracking-tighter">RS</span>
         </div>
-        <span className="text-xl font-bold tracking-tight text-white">
-          {companyInfo.name}
-        </span>
+        <div>
+          <span className="text-xl font-bold tracking-tight text-white block leading-tight">
+            {companyInfo.name}
+          </span>
+          <span className="text-xs text-orange-300 font-medium">
+            {companyInfo.arabicName} • {companyInfo.tagline}
+          </span>
+        </div>
       </div>
-      <div className="w-40 h-1 rounded-full bg-slate-800 overflow-hidden">
-        <div className="h-full bg-gradient-to-r from-blue-500 to-amber-400 rounded-full animate-[progressFill_0.5s_ease-out_forwards] origin-left" />
+      <div className="w-44 h-1 rounded-full bg-slate-800 overflow-hidden">
+        <div className="h-full bg-gradient-to-r from-orange-500 to-amber-400 rounded-full animate-[progressFill_0.5s_ease-out_forwards] origin-left" />
       </div>
     </div>
   );

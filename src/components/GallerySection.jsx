@@ -47,7 +47,7 @@ export default function GallerySection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow="Visual Gallery"
-          title="Inside Our Facilities, Systems & Delivered Spaces"
+          title="Uniform Collections, Factory Lines & Branding Studio"
           subtitle="Select any photograph to open the full-resolution lightbox viewer with keyboard and touch navigation."
         />
 
@@ -62,7 +62,7 @@ export default function GallerySection() {
               key={item.id}
               type="button"
               onClick={() => setSelectedIdx(idx)}
-              className="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-slate-200 border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 text-left cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600"
+              className="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-slate-200 border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 text-left cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-600"
             >
               <img
                 src={item.src}
@@ -114,7 +114,7 @@ export default function GallerySection() {
               showPrev();
             }}
             aria-label="Previous image"
-            className="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-20 p-3 rounded-full bg-white/10 text-white hover:bg-blue-600 border border-white/20 transition-colors cursor-pointer"
+            className="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-20 p-3 rounded-full bg-white/10 text-white hover:bg-orange-600 border border-white/20 transition-colors cursor-pointer"
           >
             <ChevronLeft className="w-6 h-6" />
           </button>
@@ -126,7 +126,7 @@ export default function GallerySection() {
               showNext();
             }}
             aria-label="Next image"
-            className="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 z-20 p-3 rounded-full bg-white/10 text-white hover:bg-blue-600 border border-white/20 transition-colors cursor-pointer"
+            className="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 z-20 p-3 rounded-full bg-white/10 text-white hover:bg-orange-600 border border-white/20 transition-colors cursor-pointer"
           >
             <ChevronRight className="w-6 h-6" />
           </button>

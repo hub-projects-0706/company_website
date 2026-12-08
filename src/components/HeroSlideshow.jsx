@@ -104,17 +104,15 @@ export default function HeroSlideshow({ onNavigate }) {
           <div
             key={slide.id}
             aria-hidden={!isActive}
-            className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${
-              isActive ? 'opacity-100 z-0' : 'opacity-0 -z-10'
-            }`}
+            className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${isActive ? 'opacity-100 z-0' : 'opacity-0 -z-10'
+              }`}
           >
             <img
               src={slide.image}
               alt={slide.alt}
               loading={index === 0 ? 'eager' : 'lazy'}
-              className={`w-full h-full object-cover object-center ${
-                isActive ? 'animate-ken-burns' : ''
-              }`}
+              className={`w-full h-full object-cover object-center ${isActive ? 'animate-ken-burns' : ''
+                }`}
             />
             {/* Multi-stop dark overlay for strong text readability */}
             <div className="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-950/65 to-slate-950/35" />
@@ -144,7 +142,7 @@ export default function HeroSlideshow({ onNavigate }) {
             <button
               type="button"
               onClick={() => handleCtaClick(activeSlide.primaryCta.target)}
-              className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-blue-600 text-white font-semibold text-base hover:bg-blue-500 shadow-xl shadow-blue-600/30 hover:-translate-y-0.5 transition-all cursor-pointer"
+              className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-orange-600 text-white font-semibold text-base hover:bg-orange-500 shadow-xl shadow-orange-600/30 hover:-translate-y-0.5 transition-all cursor-pointer"
             >
               <span>{activeSlide.primaryCta.label}</span>
               <ArrowRight className="w-4 h-4" />
@@ -166,7 +164,7 @@ export default function HeroSlideshow({ onNavigate }) {
         type="button"
         onClick={prevSlide}
         aria-label="Previous slide"
-        className="hidden sm:flex absolute left-4 lg:left-6 top-1/2 -translate-y-1/2 z-20 h-12 w-12 items-center justify-center rounded-full bg-slate-950/50 hover:bg-blue-600 text-white border border-white/20 backdrop-blur-md transition-all cursor-pointer"
+        className="hidden sm:flex absolute left-4 lg:left-6 top-1/2 -translate-y-1/2 z-20 h-12 w-12 items-center justify-center rounded-full bg-slate-950/50 hover:bg-orange-600 text-white border border-white/20 backdrop-blur-md transition-all cursor-pointer"
       >
         <ChevronLeft className="w-6 h-6" />
       </button>
@@ -175,7 +173,7 @@ export default function HeroSlideshow({ onNavigate }) {
         type="button"
         onClick={nextSlide}
         aria-label="Next slide"
-        className="hidden sm:flex absolute right-4 lg:right-6 top-1/2 -translate-y-1/2 z-20 h-12 w-12 items-center justify-center rounded-full bg-slate-950/50 hover:bg-blue-600 text-white border border-white/20 backdrop-blur-md transition-all cursor-pointer"
+        className="hidden sm:flex absolute right-4 lg:right-6 top-1/2 -translate-y-1/2 z-20 h-12 w-12 items-center justify-center rounded-full bg-slate-950/50 hover:bg-orange-600 text-white border border-white/20 backdrop-blur-md transition-all cursor-pointer"
       >
         <ChevronRight className="w-6 h-6" />
       </button>
@@ -195,11 +193,10 @@ export default function HeroSlideshow({ onNavigate }) {
                   aria-selected={isActive}
                   aria-label={`Go to slide ${index + 1}: ${slide.eyebrow}`}
                   onClick={() => goToSlide(index)}
-                  className={`h-2.5 rounded-full transition-all duration-300 cursor-pointer ${
-                    isActive
-                      ? 'w-9 bg-amber-400 shadow-sm shadow-amber-400/50'
-                      : 'w-2.5 bg-white/45 hover:bg-white/80'
-                  }`}
+                  className={`h-2.5 rounded-full transition-all duration-300 cursor-pointer ${isActive
+                    ? 'w-9 bg-amber-400 shadow-sm shadow-amber-400/50'
+                    : 'w-2.5 bg-white/45 hover:bg-white/80'
+                    }`}
                 />
               );
             })}

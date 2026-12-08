@@ -3,14 +3,12 @@ import {
   MapPin,
   Phone,
   Mail,
-  Clock,
+  Globe,
   Send,
   CheckCircle2,
   MessageCircle,
-  Linkedin,
-  Twitter,
+  Facebook,
   Instagram,
-  Youtube,
 } from 'lucide-react';
 import { companyInfo } from '../data/companyData';
 import { useScrollReveal } from '../hooks/useScrollReveal';
@@ -34,7 +32,7 @@ export default function ContactSection({ prefillSubject }) {
     if (prefillSubject) {
       setFormData((prev) => ({
         ...prev,
-        subject: `Enquiry: ${prefillSubject}`,
+        subject: `Uniform Enquiry: ${prefillSubject}`,
       }));
       setSubmitted(false);
     }
@@ -76,7 +74,7 @@ export default function ContactSection({ prefillSubject }) {
   };
 
   const whatsappText = encodeURIComponent(
-    `Hello ${companyInfo.shortName}, I would like to discuss an enquiry.`
+    `Hello ${companyInfo.name}, I would like to enquire about custom uniforms.`
   );
   const whatsappUrl = `https://wa.me/${companyInfo.whatsappNumber}?text=${whatsappText}`;
 
@@ -90,8 +88,8 @@ export default function ContactSection({ prefillSubject }) {
       >
         <SectionHeader
           eyebrow="Contact Us"
-          title="Connect With Vaganian Apparel & Sourcing Team"
-          subtitle="Share your garment specifications, bulk order quantities, or private-label requirements. Our team responds promptly during business hours."
+          title="Connect With NEW AL RAHA Uniforms — Ajman, UAE"
+          subtitle="Request a quotation for custom Corporate, Hospitality, Medical, School, Industrial, or Security uniforms, Silk Screen Printing, Computerized Embroidery, and DTF Printing."
         />
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
@@ -99,20 +97,20 @@ export default function ContactSection({ prefillSubject }) {
           <div className="lg:col-span-5 space-y-6">
             <div className="bg-slate-950 text-white rounded-3xl p-7 sm:p-8 shadow-xl space-y-6">
               <div>
-                <h3 className="text-xl font-bold mb-1">Corporate Office</h3>
-                <p className="text-sm text-slate-300">
-                  Direct channels for commercial enquiries and site consultations.
+                <h3 className="text-xl font-bold mb-1">{companyInfo.name}</h3>
+                <p className="text-xs font-medium text-amber-300">
+                  {companyInfo.arabicName} • {companyInfo.legalName}
                 </p>
               </div>
 
               <div className="space-y-4">
                 <div className="flex items-start gap-3.5">
-                  <div className="w-10 h-10 rounded-xl bg-blue-600/20 text-blue-400 flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-orange-600/20 text-orange-400 flex items-center justify-center shrink-0">
                     <MapPin className="w-5 h-5" />
                   </div>
                   <div>
                     <p className="text-xs font-semibold uppercase tracking-wider text-slate-400">
-                      Address
+                      Factory &amp; Office Address
                     </p>
                     <p className="text-sm text-slate-100 mt-0.5">
                       {companyInfo.address}
@@ -123,50 +121,71 @@ export default function ContactSection({ prefillSubject }) {
                 </div>
 
                 <div className="flex items-start gap-3.5">
-                  <div className="w-10 h-10 rounded-xl bg-blue-600/20 text-blue-400 flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-orange-600/20 text-orange-400 flex items-center justify-center shrink-0">
                     <Phone className="w-5 h-5" />
                   </div>
                   <div>
                     <p className="text-xs font-semibold uppercase tracking-wider text-slate-400">
-                      Contact Number
+                      Phone &amp; WhatsApp
                     </p>
-                    <a
-                      href={`tel:${companyInfo.phone.replace(/[^+\d]/g, '')}`}
-                      className="text-sm text-slate-100 hover:text-amber-300 transition-colors mt-0.5 inline-block"
-                    >
-                      {companyInfo.phone}
-                    </a>
+                    <div className="space-y-1 mt-0.5">
+                      <a
+                        href={`tel:${companyInfo.phone.replace(/[^+\d]/g, '')}`}
+                        className="text-sm text-slate-100 hover:text-amber-300 transition-colors block"
+                      >
+                        {companyInfo.phone}
+                      </a>
+                      <a
+                        href={`tel:${companyInfo.secondaryPhone.replace(/[^+\d]/g, '')}`}
+                        className="text-sm text-slate-100 hover:text-amber-300 transition-colors block"
+                      >
+                        {companyInfo.secondaryPhone}
+                      </a>
+                    </div>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-3.5">
-                  <div className="w-10 h-10 rounded-xl bg-blue-600/20 text-blue-400 flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-orange-600/20 text-orange-400 flex items-center justify-center shrink-0">
                     <Mail className="w-5 h-5" />
                   </div>
                   <div>
                     <p className="text-xs font-semibold uppercase tracking-wider text-slate-400">
-                      Official Email
+                      Official Emails
                     </p>
-                    <a
-                      href={`mailto:${companyInfo.email}`}
-                      className="text-sm text-slate-100 hover:text-amber-300 transition-colors mt-0.5 inline-block break-all"
-                    >
-                      {companyInfo.email}
-                    </a>
+                    <div className="space-y-1 mt-0.5">
+                      <a
+                        href={`mailto:${companyInfo.email}`}
+                        className="text-sm text-slate-100 hover:text-amber-300 transition-colors block break-all"
+                      >
+                        {companyInfo.email}
+                      </a>
+                      <a
+                        href={`mailto:${companyInfo.secondaryEmail}`}
+                        className="text-sm text-slate-100 hover:text-amber-300 transition-colors block break-all"
+                      >
+                        {companyInfo.secondaryEmail}
+                      </a>
+                    </div>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-3.5">
-                  <div className="w-10 h-10 rounded-xl bg-blue-600/20 text-blue-400 flex items-center justify-center shrink-0">
-                    <Clock className="w-5 h-5" />
+                  <div className="w-10 h-10 rounded-xl bg-orange-600/20 text-orange-400 flex items-center justify-center shrink-0">
+                    <Globe className="w-5 h-5" />
                   </div>
                   <div>
                     <p className="text-xs font-semibold uppercase tracking-wider text-slate-400">
-                      Business Hours
+                      Website
                     </p>
-                    <p className="text-sm text-slate-100 mt-0.5">
-                      {companyInfo.workingHours}
-                    </p>
+                    <a
+                      href={`https://${companyInfo.website}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm text-slate-100 hover:text-amber-300 transition-colors mt-0.5 inline-block"
+                    >
+                      {companyInfo.website}
+                    </a>
                   </div>
                 </div>
               </div>
@@ -180,59 +199,31 @@ export default function ContactSection({ prefillSubject }) {
                   className="w-full inline-flex items-center justify-center gap-2.5 px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm transition-colors shadow-lg shadow-emerald-600/20"
                 >
                   <MessageCircle className="w-5 h-5" />
-                  <span>Chat on WhatsApp</span>
+                  <span>Chat on WhatsApp ({companyInfo.phone})</span>
                 </a>
 
-                <div className="flex items-center justify-between pt-1">
-                  <span className="text-xs font-medium text-slate-400">
-                    Connect with us:
+                <div className="pt-1 space-y-2">
+                  <span className="text-xs font-medium text-slate-400 block">
+                    Social Pages:
                   </span>
-                  <div className="flex items-center gap-2">
-                    <a
-                      href={companyInfo.social.linkedin}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label="LinkedIn"
-                      className="p-2 rounded-lg bg-slate-900 text-slate-300 hover:bg-blue-600 hover:text-white transition-colors"
-                    >
-                      <Linkedin className="w-4 h-4" />
-                    </a>
-                    <a
-                      href={companyInfo.social.twitter}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label="X / Twitter"
-                      className="p-2 rounded-lg bg-slate-900 text-slate-300 hover:bg-blue-600 hover:text-white transition-colors"
-                    >
-                      <Twitter className="w-4 h-4" />
-                    </a>
-                    <a
-                      href={companyInfo.social.instagram}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label="Instagram"
-                      className="p-2 rounded-lg bg-slate-900 text-slate-300 hover:bg-blue-600 hover:text-white transition-colors"
-                    >
-                      <Instagram className="w-4 h-4" />
-                    </a>
-                    <a
-                      href={companyInfo.social.youtube}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label="YouTube"
-                      className="p-2 rounded-lg bg-slate-900 text-slate-300 hover:bg-blue-600 hover:text-white transition-colors"
-                    >
-                      <Youtube className="w-4 h-4" />
-                    </a>
+                  <div className="flex flex-wrap items-center gap-2 text-xs text-slate-200">
+                    <span className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-800">
+                      <Facebook className="w-3.5 h-3.5 text-orange-400 shrink-0" />
+                      <span>{companyInfo.socialHandle}</span>
+                    </span>
+                    <span className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-800">
+                      <Instagram className="w-3.5 h-3.5 text-orange-400 shrink-0" />
+                      <span>{companyInfo.socialHandle}</span>
+                    </span>
                   </div>
                 </div>
               </div>
             </div>
 
-            {/* Google Maps Integration */}
+            {/* Google Maps Integration (Ajman Industrial Area 2) */}
             <div className="rounded-3xl overflow-hidden border border-slate-200 shadow-sm bg-slate-100 h-60">
               <iframe
-                title="Company Office Location Map"
+                title="NEW AL RAHA Uniforms Location Map - New Industrial Area 2, Ajman, UAE"
                 src={companyInfo.mapEmbedUrl}
                 className="w-full h-full border-0"
                 loading="lazy"
@@ -244,10 +235,10 @@ export default function ContactSection({ prefillSubject }) {
           {/* Right Column: Enquiry Form */}
           <div className="lg:col-span-7 bg-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200/80 shadow-sm">
             <h3 className="text-2xl font-bold text-slate-900 mb-2">
-              Send Us an Enquiry
+              Request a Uniform Quotation
             </h3>
             <p className="text-sm sm:text-base text-slate-600 mb-7">
-              Complete the form below with your contact details and project overview.
+              Tell us your uniform category, quantity, and embroidery or printing requirements.
             </p>
 
             {submitted ? (
@@ -256,20 +247,20 @@ export default function ContactSection({ prefillSubject }) {
                   <CheckCircle2 className="w-8 h-8" />
                 </div>
                 <h4 className="text-xl font-bold text-slate-900">
-                  Enquiry Recorded Successfully
+                  Enquiry Prepared Successfully
                 </h4>
                 <p className="mt-2 text-slate-600 max-w-md mx-auto text-sm sm:text-base">
                   Thank you, <span className="font-semibold text-slate-900">{formData.name}</span>. Your message regarding{' '}
-                  <span className="font-semibold text-slate-900">{formData.subject}</span> has been validated and prepared for follow-up.
+                  <span className="font-semibold text-slate-900">{formData.subject}</span> is ready to send to {companyInfo.email}.
                 </p>
                 <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
                   <a
-                    href={`mailto:${companyInfo.email}?subject=${encodeURIComponent(
+                    href={`mailto:${companyInfo.email}?cc=${companyInfo.secondaryEmail}&subject=${encodeURIComponent(
                       formData.subject
                     )}&body=${encodeURIComponent(
                       `Name: ${formData.name}\nPhone: ${formData.phone}\nEmail: ${formData.email}\n\n${formData.message}`
                     )}`}
-                    className="px-5 py-2.5 rounded-xl bg-blue-600 text-white text-sm font-semibold hover:bg-blue-700 transition-colors"
+                    className="px-5 py-2.5 rounded-xl bg-orange-600 text-white text-sm font-semibold hover:bg-orange-700 transition-colors"
                   >
                     Open in Email Client
                   </a>
@@ -301,8 +292,8 @@ export default function ContactSection({ prefillSubject }) {
                       type="text"
                       value={formData.name}
                       onChange={handleChange}
-                      placeholder="Alex Morgan"
-                      className={`w-full px-4 py-3 rounded-xl bg-white border text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-600 transition ${
+                      placeholder="Your Name"
+                      className={`w-full px-4 py-3 rounded-xl bg-white border text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-orange-600 transition ${
                         errors.name ? 'border-red-400' : 'border-slate-300'
                       }`}
                     />
@@ -325,7 +316,7 @@ export default function ContactSection({ prefillSubject }) {
                       value={formData.email}
                       onChange={handleChange}
                       placeholder="name@company.com"
-                      className={`w-full px-4 py-3 rounded-xl bg-white border text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-600 transition ${
+                      className={`w-full px-4 py-3 rounded-xl bg-white border text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-orange-600 transition ${
                         errors.email ? 'border-red-400' : 'border-slate-300'
                       }`}
                     />
@@ -349,8 +340,8 @@ export default function ContactSection({ prefillSubject }) {
                       type="tel"
                       value={formData.phone}
                       onChange={handleChange}
-                      placeholder="+91 83056 43333"
-                      className={`w-full px-4 py-3 rounded-xl bg-white border text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-600 transition ${
+                      placeholder="+971 55 947 3665"
+                      className={`w-full px-4 py-3 rounded-xl bg-white border text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-orange-600 transition ${
                         errors.phone ? 'border-red-400' : 'border-slate-300'
                       }`}
                     />
@@ -372,8 +363,8 @@ export default function ContactSection({ prefillSubject }) {
                       type="text"
                       value={formData.subject}
                       onChange={handleChange}
-                      placeholder="Bulk Order / Private Label / Fabric Enquiry"
-                      className={`w-full px-4 py-3 rounded-xl bg-white border text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-600 transition ${
+                      placeholder="Corporate / Hospitality / Industrial Uniforms"
+                      className={`w-full px-4 py-3 rounded-xl bg-white border text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-orange-600 transition ${
                         errors.subject ? 'border-red-400' : 'border-slate-300'
                       }`}
                     />
@@ -396,8 +387,8 @@ export default function ContactSection({ prefillSubject }) {
                     rows={5}
                     value={formData.message}
                     onChange={handleChange}
-                    placeholder="Briefly describe your garment category, fabric preferences, target quantities, or delivery timeline..."
-                    className={`w-full px-4 py-3 rounded-xl bg-white border text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-600 transition resize-y ${
+                    placeholder="Specify uniform type (Corporate, Hotel, Medical, School, Industrial, Security), quantity, sizes, and embroidery/printing needs..."
+                    className={`w-full px-4 py-3 rounded-xl bg-white border text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-orange-600 transition resize-y ${
                       errors.message ? 'border-red-400' : 'border-slate-300'
                     }`}
                   />
@@ -408,7 +399,7 @@ export default function ContactSection({ prefillSubject }) {
 
                 <button
                   type="submit"
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-xl bg-blue-600 text-white font-semibold hover:bg-blue-700 shadow-lg shadow-blue-600/25 transition-all cursor-pointer"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-xl bg-orange-600 text-white font-semibold hover:bg-orange-700 shadow-lg shadow-orange-600/25 transition-all cursor-pointer"
                 >
                   <Send className="w-4 h-4" />
                   <span>Submit Enquiry</span>

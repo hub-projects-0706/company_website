@@ -10,21 +10,20 @@ export default function ProductsSection({ onSelectProduct }) {
     <section id="products" className="scroll-mt-20 py-20 lg:py-28 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
-          eyebrow="Engineered Products"
-          title="Modular Systems Built for Commercial Reliability"
-          subtitle="Explore our core commercial hardware and workspace product lines—engineered for clean integration, durability, and low-maintenance operation."
+          eyebrow="Uniform Product Catalogue"
+          title="Custom Uniform Lines & Branding Solutions"
+          subtitle="Explore our complete product catalog covering Corporate Wear, Hotel & Hospitality, Medical, School, Industrial & Security Uniforms, plus Embroidery and Printing."
         />
 
         <div
           ref={gridRef}
-          className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 lg:gap-8 ${
-            gridVisible ? 'reveal-visible' : 'reveal-hidden'
-          }`}
+          className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 lg:gap-8 ${gridVisible ? 'reveal-visible' : 'reveal-hidden'
+            }`}
         >
           {productsData.map((product) => (
             <article
               key={product.id}
-              className="group flex flex-col bg-white rounded-2xl overflow-hidden border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-blue-300 transition-all duration-300"
+              className="group flex flex-col bg-white rounded-2xl overflow-hidden border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-orange-300 transition-all duration-300"
             >
               <div className="relative aspect-[4/3] overflow-hidden bg-slate-100">
                 <img
@@ -41,7 +40,7 @@ export default function ProductsSection({ onSelectProduct }) {
 
               <div className="flex-1 flex flex-col justify-between p-6 sm:p-7">
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-wider text-blue-700 mb-1.5">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-orange-700 mb-1.5">
                     {product.subtitle}
                   </p>
                   <h3 className="text-xl font-bold text-slate-900 leading-snug">
@@ -56,7 +55,7 @@ export default function ProductsSection({ onSelectProduct }) {
                   <button
                     type="button"
                     onClick={() => onSelectProduct(product)}
-                    className="w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-slate-900 text-white text-sm font-semibold hover:bg-blue-600 transition-colors cursor-pointer"
+                    className="w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-slate-900 text-white text-sm font-semibold hover:bg-orange-600 transition-colors cursor-pointer"
                   >
                     <span>Product Details</span>
                     <ArrowUpRight className="w-4 h-4" />

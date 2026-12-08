@@ -2,36 +2,39 @@ import hero1 from '../assets/hero-1.jpg';
 import hero2 from '../assets/hero-2.jpg';
 import hero3 from '../assets/hero-3.jpg';
 import hero4 from '../assets/hero-4.jpg';
-import product1 from '../assets/product-1.jpg';
-import product2 from '../assets/product-2.jpg';
-import product3 from '../assets/product-3.jpg';
+import hero5 from '../assets/hero-5.jpg';
+import studioImg from '../assets/studio.jpg';
+import productCorporate from '../assets/product-1.jpg';
+import productBatches from '../assets/product-2.jpg';
+import productHospitality from '../assets/product-hospitality.jpg';
+import productMedical from '../assets/product-medical.jpg';
+import productSchool from '../assets/product-school.jpg';
+import productIndustrial from '../assets/product-industrial.jpg';
 
 /**
- * Central configuration for Vaganian (Garments & Apparel).
- * Update address, map coordinates, and replace sample placeholders
- * with verified company milestones and client entries before launch.
+ * Company Profile Data — Strictly extracted from the 12-page
+ * NEW AL RAHA Uniforms (AL RAHA SILK SCREEN TRADING LLC) PDF.
  */
 
 export const companyInfo = {
-  name: 'Vaganian',
-  shortName: 'Vaganian',
-  tagline: 'Precision Garment Manufacturing, Apparel Sourcing & Private Label',
+  name: 'NEW AL RAHA Uniforms',
+  arabicName: 'نيو الراحة يونيورمس',
+  shortName: 'NEW AL RAHA Uniforms',
+  legalName: 'AL RAHA SILK SCREEN TRADING LLC',
+  tagline: 'Experience The Best',
   description:
-    'Vaganian is a dedicated garments and apparel partner delivering tailored woven wear, fine knitwear, private-label production, and disciplined quality control for retail brands and corporate buyers.',
-  address: '[Your Garment Unit / Showroom Street Address]',
-  cityCountry: '[City, State, PIN Code, India]',
-  phone: '+91 83056 43333',
-  whatsappNumber: '918305643333',
-  email: 'info@Vaganianworld.Com',
-  workingHours: 'Mon – Sat: 9:30 AM – 6:30 PM',
+    'NEW AL RAHA uniform industry with over 22 years of quality experience established in the Middle East. One of the leading manufacturers and suppliers of uniforms and protective work wear, providing Silk Screening, Computerized Embroidery, and DTF Printing.',
+  address: 'New Industrial Area 2, P.O. Box: 2749',
+  cityCountry: 'Ajman - UAE',
+  phone: '+971 55 947 3665',
+  secondaryPhone: '+971 54 712 8606',
+  whatsappNumber: '971559473665',
+  email: 'udhayas63@gmail.com',
+  secondaryEmail: 'ganeshram1515@gmail.com',
+  website: 'www.alrahauniforms.com',
   mapEmbedUrl:
-    'https://www.google.com/maps?q=India&output=embed',
-  social: {
-    linkedin: 'https://linkedin.com',
-    twitter: 'https://x.com',
-    instagram: 'https://instagram.com',
-    youtube: 'https://youtube.com',
-  },
+    'https://www.google.com/maps?q=New+Industrial+Area+2+Ajman+UAE&output=embed',
+  socialHandle: 'AL RAHA SILK SCREEN TRADING LLC',
 };
 
 export const navLinks = [
@@ -39,7 +42,7 @@ export const navLinks = [
   { id: 'about', label: 'About Us' },
   { id: 'services', label: 'Services' },
   { id: 'products', label: 'Products' },
-  { id: 'projects', label: 'Projects' },
+  { id: 'projects', label: 'Categories' },
   { id: 'gallery', label: 'Gallery' },
   { id: 'contact', label: 'Contact' },
 ];
@@ -48,203 +51,231 @@ export const heroSlides = [
   {
     id: 1,
     image: hero1,
-    alt: 'Vaganian garments showroom and tailored apparel display at dusk',
-    eyebrow: 'Vaganian Garments & Apparel',
-    headline: 'Crafting Refined Garments with Precision & Consistency',
+    alt: 'Corporate, medical, hospitality, and industrial uniforms by NEW AL RAHA Uniforms',
+    eyebrow: 'Over 22 Years in the Middle East',
+    headline: 'Leading Manufacturers & Suppliers of Uniforms and Protective Work Wear',
     description:
-      'From curated textile sourcing to structured stitching and finishing, Vaganian delivers dependable apparel manufacturing for modern fashion labels and enterprise buyers.',
+      'NEW AL RAHA Uniforms offers Corporate Wears, Hotels & Restaurants Uniform, Hospitality Uniform, Medical Uniform, School Uniform, Industrial Uniform, and Security Uniforms manufactured in our Ajman factory.',
     primaryCta: { label: 'Explore Our Company', target: '#about' },
     secondaryCta: { label: 'Our Services', target: '#services' },
   },
   {
     id: 2,
     image: hero2,
-    alt: 'Contemporary garment design and pattern-making studio with fabric swatches',
-    eyebrow: 'Pattern Engineering & Sampling',
-    headline: 'From Tech Pack & Fabric Swatch to Production Fit',
+    alt: 'Hotel and hospitality uniforms including vest coat, shirts, chef jackets, and aprons',
+    eyebrow: 'Hotel & Hospitality Uniform',
+    headline: 'Uniforms for Hotels, Restaurants & Hospitality Teams',
     description:
-      'Our pattern makers and sampling specialists translate design briefs into accurate silhouettes, graded size runs, and pre-production prototypes.',
-    primaryCta: { label: 'Our Services', target: '#services' },
-    secondaryCta: { label: 'View Collections', target: '#projects' },
+      'Complete hospitality uniform range covering Vest Coat, Shirts, Chef Caps, Chef Jackets, Chef Trouser, Apron, and Staff Uniform.',
+    primaryCta: { label: 'Explore Products', target: '#products' },
+    secondaryCta: { label: 'Contact Us', target: '#contact' },
   },
   {
     id: 3,
     image: hero3,
-    alt: 'Clean modern garment stitching and apparel production floor',
-    eyebrow: 'Scalable Apparel Production',
-    headline: 'Disciplined Stitching Lines Built for Reliable Turnaround',
+    alt: 'Industrial protective uniforms and security uniforms',
+    eyebrow: 'Industrial & Security Uniform',
+    headline: 'Custom-Made Industrial & Security Uniforms',
     description:
-      'Organized cutting, stitching, and assembly workflows engineered to maintain uniform seam strength, sizing accuracy, and clean garment construction.',
-    primaryCta: { label: 'Explore Products', target: '#products' },
-    secondaryCta: { label: 'Request a Quote', target: '#contact' },
+      'Coverall, Safety Jackets, Boiler Suit, Oil and Waterproof Suit, Safety Vest, Safety Hat, Safety Shoes, Safety Socks, Safety Belt, Pilot Shirt, Security Shirt, Trouser, Viper Security Jacket, and Security Accessories.',
+    primaryCta: { label: 'View Products', target: '#products' },
+    secondaryCta: { label: 'Our Services', target: '#services' },
   },
   {
     id: 4,
     image: hero4,
-    alt: 'Apparel merchandising and textile leadership team reviewing samples',
-    eyebrow: 'Dedicated Buyer Partnerships',
-    headline: 'Transparent Merchandising from Sample to Dispatch',
+    alt: 'Silk screen printing, computerized embroidery, and DTF printing facility',
+    eyebrow: 'Branding & Printing Services',
+    headline: 'Silk Screen Printing, Computerized Embroidery & DTF Printing',
     description:
-      'Work directly with our merchandising and production coordinators for clear lead times, responsive sampling revisions, and dependable communication.',
-    primaryCta: { label: 'Contact Vaganian', target: '#contact' },
-    secondaryCta: { label: 'Our Services', target: '#services' },
+      'In-house embroidery machines with capacity of 1,000 pcs per day and printing machines with capacity of 1,500 pcs per day alongside silk screening.',
+    primaryCta: { label: 'Our Services', target: '#services' },
+    secondaryCta: { label: 'Contact Us', target: '#contact' },
+  },
+  {
+    id: 5,
+    image: hero5,
+    alt: 'NEW AL RAHA Uniforms factory in Ajman, UAE',
+    eyebrow: 'Ajman Factory • 25,000–50,000 Pcs / Month',
+    headline: 'In-House Manufacturing & 100% Defect-Free Quality Control',
+    description:
+      'Factory in Ajman with manpower of 25 and monthly production capacity of about 25,000–50,000 pieces—delivering on time and avoiding delays from merely importing products.',
+    primaryCta: { label: 'Explore Our Company', target: '#about' },
+    secondaryCta: { label: 'Contact Us', target: '#contact' },
   },
 ];
 
 export const aboutData = {
-  eyebrow: 'About Vaganian',
-  title: 'A Quality-Focused Garments Partner Built on Craft & Reliability',
+  eyebrow: 'We Are • Experience The Best',
+  title: 'Over 22 Years of Quality Experience in the Middle East',
   intro:
-    'Vaganian unites fabric sourcing, pattern development, apparel manufacturing, and finishing under one coordinated team.',
+    'NEW AL RAHA uniform industry is a leading manufacturer and supplier of uniforms and protective work wear established in the Middle East.',
   background:
-    'Built around practical apparel expertise and transparent buyer communication, Vaganian supports retail labels, wholesalers, and corporate uniform programs. By managing sampling, cutting, stitching, finishing, and final packing within a structured workflow, we help buyers bring consistent garments to market with confidence.',
-  image: hero2,
-  imageAlt: 'Vaganian garment design and pattern-making studio',
+    'We offer an extensive range of work wear covering Corporate Wears, Hotels & Restaurants Uniform, Hospitality Uniform, Medical Uniform, School Uniform, Industrial Uniform, and Security Uniforms. We specialize in custom-designed uniforms for all types of business manufactured in our own factory, and also provide Silk Screening, Embroidery & DTF Printing.',
+  image: studioImg,
+  imageAlt: 'NEW AL RAHA Uniforms design and pattern studio',
   mission:
-    'To manufacture dependable, well-fitted garments using quality textiles, skilled tailoring, and transparent production schedules that build lasting buyer trust.',
+    'Our Quality Control team closely inspects each semi-finished and finished product, ensuring that only 100% defect-free products reach you. Technically qualified staff oversee every stage of production, and we never compromise Quality for Quantity.',
   vision:
-    'To grow as a trusted apparel manufacturing and garment supply partner recognized for consistency, craftsmanship, and responsive service.',
+    'By manufacturing in our own Ajman factory, we provide the best possible service, deliver goods on time, and avoid the lengthy delays that can occur by merely importing products.',
   coreValues: [
     {
-      title: 'Fabric & Stitch Integrity',
+      title: '100% Defect-Free Products',
       description:
-        'Careful fabric inspection, accurate GSM verification, and clean seam construction across every batch.',
+        'Quality Control team closely inspects each semi-finished and finished product.',
     },
     {
-      title: 'Fit & Sizing Precision',
+      title: 'Avoid Import Delays',
       description:
-        'Disciplined pattern grading and pre-production fit sampling before bulk cutting begins.',
+        'Custom designed uniforms manufactured directly in our Ajman factory.',
     },
     {
-      title: 'Transparent Schedules',
+      title: 'Technically Qualified Staff',
       description:
-        'Honest lead-time commitments and regular milestone updates from sampling to dispatch.',
+        'Qualified staff at every stage of production to ensure the best possible product.',
     },
     {
-      title: 'Buyer Accountability',
+      title: 'Quality & On-Time Delivery',
       description:
-        'Direct merchandising contact on +91 83056 43333 and info@Vaganianworld.Com for prompt coordination.',
+        'We have never compromised Quality for Quantity and take utmost care to deliver goods on time.',
     },
   ],
   achievements: [
     {
-      year: 'Stage 01',
-      title: 'Design & Fabric Library',
-      detail: 'Curated woven, knit, and structured suiting fabric sourcing network (customizable milestone).',
+      year: 'Ajman Factory',
+      title: 'Manpower of 25',
+      detail: 'In-house factory located in New Industrial Area 2, Ajman - UAE.',
     },
     {
-      year: 'Stage 02',
-      title: 'In-House Pattern & Sampling',
-      detail: 'Dedicated proto-sampling, fit correction, and size-set approval workflow (customizable milestone).',
+      year: 'Monthly Production',
+      title: '25,000 – 50,000 Pieces',
+      detail: 'Monthly production capacity of about 25,000–50,000 pieces.',
     },
     {
-      year: 'Stage 03',
-      title: 'Multi-Category Garment Lines',
-      detail: 'Expanded production across woven shirts, combed knitwear, and corporate outerwear (customizable milestone).',
+      year: 'Embroidery Machines',
+      title: '1,000 Pcs / Day',
+      detail: 'In-house computerized embroidery machines making 1,000 pcs per day.',
     },
     {
-      year: 'Stage 04',
-      title: 'End-to-End Finishing & Dispatch',
-      detail: 'Integrated thread trimming, steam pressing, polybagging, and carton dispatch readiness (customizable milestone).',
+      year: 'Printing Machines',
+      title: '1,500 Pcs / Day',
+      detail: 'In-house silk screening, printing, and DTF printing capacity of 1,500 pcs per day.',
     },
+  ],
+  manufacturingFlow: [
+    'Design',
+    'Pattern Making',
+    'Fit Sample Making',
+    'Production Pattern Making',
+    'Grading',
+    'Marker Making',
+    'Fabric Spreading',
+    'Fabric Cutting',
+    'Cutting Parts Sorting or Bundling',
+    'Sewing',
+    'Garments Inspection',
+    'Garments Ironing and Finishing',
+    'Final Inspection',
+    'Garments Packing',
+    'Cartooning Shipment',
   ],
 };
 
 export const servicesData = [
   {
     id: 'srv-1',
-    icon: 'Scissors',
-    badge: 'Pre-Production',
-    title: 'Pattern Making & Proto Sampling',
+    icon: 'Briefcase',
+    badge: 'Uniforms',
+    title: 'Corporate Wears',
     description:
-      'Accurate CAD/manual pattern drafting, fit prototypes, and graded size sets developed from your sketches or tech packs.',
+      'Custom designed corporate uniforms covering Suiting & Shirting, Trousers, Skirts, and Polo T Shirts.',
     fullDescription:
-      'Our pattern masters turn concept sketches, reference garments, or detailed tech packs into balanced, wearable silhouettes. We refine collar roll, shoulder pitch, and shrinkage allowances during sampling so bulk production stays true to fit.',
+      'Custom designed Corporate Wears manufactured in our Ajman factory with Quality Control inspection at every stage.',
     highlights: [
-      'Tech pack & measurement spec review',
-      'Proto, fit & pre-production samples',
-      'Accurate multi-size pattern grading',
-      'Shrinkage & wash-test adjustments',
+      'Suiting & Shirting',
+      'Trousers',
+      'Skirts',
+      'Polo T Shirt',
     ],
   },
   {
     id: 'srv-2',
-    icon: 'Layers',
-    badge: 'Material Supply',
-    title: 'Fabric & Trim Sourcing',
+    icon: 'UtensilsCrossed',
+    badge: 'Uniforms',
+    title: 'Hotel & Hospitality Uniform',
     description:
-      'Sourcing cotton, linen, blends, pique knits, interlinings, buttons, and custom woven labels matched to your garment specs.',
+      'Hotels & Restaurants and Hospitality uniforms including Vest Coat, Shirts, Chef Caps, Chef Jackets, Chef Trouser, Apron, and Staff Uniform.',
     fullDescription:
-      'Great garments begin with dependable textiles. We source breathable shirting cottons, combed jersey and pique knits, twill bottoms, and custom trims—matching shade continuity, GSM weight, and hand-feel targets.',
+      'Extensive range of Hotels & Restaurants and Hospitality uniforms manufactured in-house for kitchen and staff teams.',
     highlights: [
-      'Woven shirting, twill & denim sourcing',
-      'Combed cotton & blended knit fabrics',
-      'Custom buttons, zippers & interlinings',
-      'Private-label care & woven neck tags',
+      'Vest Coat & Shirts',
+      'Chef Caps & Chef Jackets',
+      'Chef Trouser & Apron',
+      'Staff Uniform',
     ],
   },
   {
     id: 'srv-3',
-    icon: 'Shirt',
-    badge: 'OEM / ODM',
-    title: 'Private Label Garment Manufacturing',
+    icon: 'Stethoscope',
+    badge: 'Uniforms',
+    title: 'Medical Uniform',
     description:
-      'Full-package cut-make-trim (CMT) and FOB apparel manufacturing tailored for emerging and established clothing brands.',
+      'Medical uniforms covering Scrub Suit, Nurse Uniform, Lab Coat, and Patient Uniform.',
     fullDescription:
-      'Partner with Vaganian to produce your branded apparel collections under strict confidentiality. From fabric cutting and line stitching to custom hangtags and retail folding, we handle the full manufacturing cycle.',
+      'Manufactured in our Ajman factory with semi-finished and finished quality control inspection to ensure 100% defect-free medical uniforms.',
     highlights: [
-      'Cut, Make & Trim (CMT) or FOB options',
-      'Dedicated woven & knit production lines',
-      'Custom brand labeling & packaging',
-      'Flexible seasonal run coordination',
+      'Scrub Suit',
+      'Nurse Uniform',
+      'Lab Coat',
+      'Patient Uniform',
     ],
   },
   {
     id: 'srv-4',
-    icon: 'Sparkles',
-    badge: 'Enterprise Apparel',
-    title: 'Corporate Uniforms & Workwear',
+    icon: 'GraduationCap',
+    badge: 'Uniforms',
+    title: 'School Uniform',
     description:
-      'Durable, comfortable branded shirts, polos, jackets, and hospitality or industrial uniforms crafted for daily wear.',
+      'School uniforms covering Polo Shirts, Blazers, Trousers, Shorts, and Skirts.',
     fullDescription:
-      'Equip your workforce with cohesive, well-tailored corporate apparel. We produce breathable office shirts, embroidered polo tees, and durable workwear jackets engineered for colorfastness and repeated laundering.',
+      'Complete School Uniform manufacturing including Polo Shirts, Blazers, Trousers, Shorts & Skirts.',
     highlights: [
-      'Custom embroidery & logo placement',
-      'Colorfast, wash-durable fabrics',
-      'Full unisex & tailored size runs',
-      'Repeat replenishment support',
+      "Polo's Shirts & Blazers",
+      'Trouser',
+      'Shorts & Skirts',
+      'Custom Designed School Uniforms',
     ],
   },
   {
     id: 'srv-5',
-    icon: 'ShieldCheck',
-    badge: 'Inspection',
-    title: 'Quality Control & Finishing',
+    icon: 'HardHat',
+    badge: 'Workwear & Security',
+    title: 'Industrial & Security Uniform',
     description:
-      'Inline seam checks, measurement audits, stain inspection, steam pressing, and needle-free retail finishing.',
+      'Custom made industrial uniforms for women & men and security uniforms with full safety and security accessories.',
     fullDescription:
-      'Quality is checked throughout production—not just at packing. Our inspection team verifies stitch density, collar symmetry, button pull strength, and measurement tolerances before steam pressing and final folding.',
+      'We provide custom made industrial uniforms for women & men alongside Security Uniforms and security accessories.',
     highlights: [
-      'Raw fabric & shade-band checks',
-      'Inline & end-of-line seam audits',
-      'Measurement tolerance verification',
-      'Steam pressing & clean poly-packing',
+      'Coverall, Boiler Suit & Oil and Waterproof Suit',
+      'Safety Jackets, Safety Vest, Safety Hat, Safety Shoes, Socks & Belt',
+      'Pilot Shirt, Security Shirt, Trouser & Security Vest',
+      'Viper Security Jacket & Security Accessories',
     ],
   },
   {
     id: 'srv-6',
-    icon: 'PackageCheck',
-    badge: 'Logistics',
-    title: 'Custom Packaging & Dispatch',
+    icon: 'Cpu',
+    badge: 'Branding & Print',
+    title: 'Silk Screen Printing, Computerized Embroidery & DTF Printing',
     description:
-      'Size-assorted carton packing, barcode tagging, hanger or flat-pack presentation, and coordinated domestic or export dispatch.',
+      'In-house Silk Screen Printing (1,500 pcs/day), Computerized Embroidery (1,000 pcs/day), and DTF Printing.',
     fullDescription:
-      'We prepare finished garments to match your warehouse or retail floor requirements—supporting flat-folded polybags, tissue inserts, hangtag price stickers, and clearly labeled master cartons.',
+      'In-house embroidery machines with capacity of 1,000 pcs per day and printing machines with capacity of 1,500 pcs per day, plus silk screening and DTF printing.',
     highlights: [
-      'Flat-pack or hanging garment prep',
-      'Ratio & solid-size carton packing',
-      'Barcode & SKU carton labeling',
-      'Scheduled domestic & export dispatch',
+      'Silk Screen Printing',
+      'Computerized Embroidery (1,000 pcs/day)',
+      'DTF Printing',
+      'Printing Machines (1,500 pcs/day)',
     ],
   },
 ];
@@ -252,307 +283,374 @@ export const servicesData = [
 export const productsData = [
   {
     id: 'prod-1',
-    badge: 'Woven Collection',
-    title: 'Tailored Formal & Casual Shirts',
-    subtitle: 'Poplin, Oxford & Linen-Blend Shirting',
-    image: product1,
+    badge: 'Corporate Wear',
+    title: 'Corporate Wear',
+    subtitle: 'Suiting & Shirting • Trousers • Skirts • Polo T Shirt',
+    image: productCorporate,
     description:
-      'Crisp single-needle and twin-needle stitched woven shirts featuring fused collars, clean plackets, and breathable natural cotton weaves.',
+      'Corporate Wear range covering Suiting & Shirting, Trousers, Skirts, and Polo T Shirts.',
     fullDescription:
-      'Engineered for dress, smart-casual, and corporate collections. Available in 100% cotton poplin, Oxford weave, twill, and cotton-linen blends with customizable collar styles, cuffs, and private-label trim packages.',
+      'Custom designed Corporate Wear manufactured in our Ajman factory, inspected for 100% defect-free quality.',
     highlights: [
-      '100% cotton, Oxford & blend options',
-      'Clean fused collar & cuff construction',
-      'Custom slim, regular & relaxed fits',
-      'Private-label woven tags & packaging',
+      'Suiting & Shirting',
+      'Trousers',
+      'Skirts',
+      'Polo T Shirt',
     ],
   },
   {
     id: 'prod-2',
-    badge: 'Knitwear Line',
-    title: 'Combed Cotton Polos, Tees & Fleece',
-    subtitle: 'Single Jersey, Pique & French Terry',
-    image: product2,
+    badge: 'Hospitality',
+    title: 'Hotel & Hospitality Uniform',
+    subtitle: 'Vest Coat • Chef Jackets • Staff Uniform',
+    image: productHospitality,
     description:
-      'Soft-touch combed cotton crew necks, structured pique polo shirts, and brushed fleece hoodies with reinforced neck tapes.',
+      'Hotel & Hospitality Uniform covering Vest Coat, Shirts, Chef Caps, Chef Jackets, Chef Trouser, Apron, and Staff Uniform.',
     fullDescription:
-      'Produced from bio-washed combed yarns for minimal pilling and lasting shape retention. Ideal for retail essentials, streetwear capsules, and branded corporate or event apparel.',
+      'Manufactured in our Ajman factory covering front-of-house, kitchen, and staff uniform items.',
     highlights: [
-      '180–340 GSM jersey, pique & fleece',
-      'Pre-shrunk & bio-washed finish',
-      'Reinforced shoulder & collar taping',
-      'Supports screen print & embroidery',
+      'Vest Coat & Shirts',
+      'Chef Caps & Chef Jackets',
+      'Chef Trouser & Apron',
+      'Staff Uniform',
     ],
   },
   {
     id: 'prod-3',
-    badge: 'Bottoms & Outerwear',
-    title: 'Structured Chinos, Denim & Work Jackets',
-    subtitle: 'Heavy Twill & Stretch Cotton Apparel',
-    image: product3,
+    badge: 'Medical',
+    title: 'Medical Uniform',
+    subtitle: 'Scrub Suit • Nurse Uniform • Lab Coat • Patient Uniform',
+    image: productMedical,
     description:
-      'Durable twill chinos, clean-wash denim, and structured chore or workwear jackets built with reinforced bar-tack stress points.',
+      'Medical Uniform range covering Scrub Suit, Nurse Uniform, Lab Coat, and Patient Uniform.',
     fullDescription:
-      'Designed for everyday durability and sharp silhouette retention. Features heavy-duty pocket bags, branded metal hardware options, and enzyme or garment-wash finishing.',
+      'Medical Uniform items manufactured under strict Quality Control checks on semi-finished and finished garments.',
     highlights: [
-      'Cotton twill, canvas & denim fabrics',
-      'Bar-tack reinforced stress seams',
-      'Garment-wash & enzyme softening',
-      'Custom hardware & leatherette patches',
+      'Scrub Suit',
+      'Nurse Uniform',
+      'Lab Coat',
+      'Patient Uniform',
+    ],
+  },
+  {
+    id: 'prod-4',
+    badge: 'School',
+    title: 'School Uniform',
+    subtitle: "Polo's Shirts - Blazers • Trouser - Shorts & Skirts",
+    image: productSchool,
+    description:
+      "School Uniform range covering Polo's Shirts, Blazers, Trousers, Shorts & Skirts.",
+    fullDescription:
+      'Custom manufactured School Uniform sets inspected at every production stage.',
+    highlights: [
+      "Polo's Shirts",
+      'Blazers',
+      'Trouser',
+      'Shorts & Skirts',
+    ],
+  },
+  {
+    id: 'prod-5',
+    badge: 'Industrial & Security',
+    title: 'Industrial & Security Uniform',
+    subtitle: 'Custom Made for Women & Men • Security Accessories',
+    image: productIndustrial,
+    description:
+      'Coverall, Safety Jackets, Red Coverall, Boiler Suit, Oil and Waterproof Suit, Safety Vest, Safety Hat, Safety Shoes, Safety Socks, Safety Belt, Pilot Shirt, Security Shirt, Trouser, Viper Security Jacket & Security Accessories.',
+    fullDescription:
+      'We provide custom made industrial uniforms for women & men and complete security uniforms with security accessories.',
+    highlights: [
+      'Coverall, Red Coverall, Boiler Suit & Oil and Waterproof Suit',
+      'Safety Jackets, Safety Vest, Safety Hat, Safety Shoes, Safety Socks & Safety Belt',
+      'Pilot Shirt, Security Shirt, Trouser & Security Vest',
+      'Viper Security Jacket & Security Accessories',
+    ],
+  },
+  {
+    id: 'prod-6',
+    badge: 'Embroidery & Printing',
+    title: 'Computerized Embroidery, Screen & DTF Printing',
+    subtitle: '1,000 Pcs/Day Embroidery • 1,500 Pcs/Day Printing',
+    image: hero4,
+    description:
+      'In-house Computerized Embroidery, Silk Screen Printing, and DTF Printing for uniforms, caps, vests, aprons, bags, and patches.',
+    fullDescription:
+      'We have embroidery machines with capacity of 1,000 pcs per day and printing machines with capacity of 1,500 pcs per day, plus silk screening and DTF printing.',
+    highlights: [
+      'Computerized Embroidery (1,000 pcs/day)',
+      'Silk Screen Printing (1,500 pcs/day)',
+      'DTF Printing',
+      'Custom Caps, Patches, Aprons & Vests',
     ],
   },
 ];
 
 export const whyChooseUsData = {
-  eyebrow: 'Why Choose Vaganian',
-  title: 'Apparel Craftsmanship Backed by Production Discipline',
+  eyebrow: 'In-House Capacity & Quality Control',
+  title: 'Over 22 Years Experience & Ajman In-House Factory',
   subtitle:
-    'Brands and corporate buyers work with Vaganian for consistent garment fit, clean finishing, and transparent communication from first sample to final carton.',
+    'Factory in Ajman with manpower of 25, monthly production capacity of 25,000–50,000 pieces, and Quality Control at every production stage.',
   strengths: [
     {
       icon: 'Clock',
-      title: 'Reliable Turnaround',
+      title: 'Over 22 Years Experience',
       description:
-        'Structured cutting-to-packing schedules keep seasonal retail drops and corporate uniform rollouts on track.',
+        'Established in the Middle East as a leading manufacturer and supplier of uniforms and protective work wear.',
     },
     {
       icon: 'Users',
-      title: 'Skilled Apparel Team',
+      title: 'Ajman Factory (Manpower 25)',
       description:
-        'Experienced pattern masters, tailors, and merchandisers collaborate under one roof.',
+        'Own factory in New Industrial Area 2, Ajman producing 25,000–50,000 pieces monthly without import delays.',
     },
     {
       icon: 'Award',
-      title: 'Multi-Stage Quality Checks',
+      title: '100% Defect-Free QC',
       description:
-        'Fabric, inline stitching, measurement tolerances, and finishing are audited at every stage.',
+        'Quality Control team closely inspects each semi-finished and finished product; technically qualified staff at every stage.',
     },
     {
       icon: 'HeartHandshake',
-      title: 'Direct Communication',
+      title: 'On-Time Delivery',
       description:
-        'Accessible support via +91 83056 43333 and info@Vaganianworld.Com throughout your order lifecycle.',
+        'We have never compromised Quality for Quantity and take the utmost care to deliver goods on time.',
     },
   ],
-  // Sample placeholder statistics — update with verified Vaganian figures when ready
   stats: [
-    { value: 50, suffix: 'K+', label: 'Monthly Piece Capacity (Sample)' },
-    { value: 120, suffix: '+', label: 'Styles Developed (Sample)' },
-    { value: 35, suffix: '+', label: 'Skilled Specialists (Sample)' },
-    { value: 98, suffix: '%', label: 'Inspection Pass Target' },
+    { value: 22, suffix: '+', label: 'Years Experience in Middle East' },
+    { value: 50000, suffix: '', label: 'Monthly Piece Capacity (25,000–50,000)' },
+    { value: 1000, suffix: '/day', label: 'Embroidery Machine Capacity' },
+    { value: 1500, suffix: '/day', label: 'Printing Machine Capacity' },
   ],
 };
 
 export const projectCategories = [
   'All',
-  'Woven Wear',
-  'Knitwear',
-  'Corporate Uniforms',
-  'Outerwear',
+  'Corporate Wear',
+  'Hotel & Hospitality',
+  'Medical Uniform',
+  'School Uniform',
+  'Industrial & Security',
 ];
 
 export const projectsData = [
   {
     id: 'proj-1',
-    category: 'Woven Wear',
-    badge: 'Woven Wear',
-    title: 'Executive Poplin & Oxford Shirt Capsule',
-    subtitle: 'Sample Collection • Private Label Retail',
-    image: product1,
+    category: 'Corporate Wear',
+    badge: 'Corporate Wear',
+    title: 'Corporate Wear',
+    subtitle: 'NEW AL RAHA Uniforms',
+    image: productCorporate,
     description:
-      'Full-package woven shirting production across six core colorways with custom collar interlining and branded packaging.',
+      'Suiting & Shirting, Trousers, Skirts, and Polo T Shirts.',
     fullDescription:
-      'A representative private-label shirting program spanning fabric dyeing coordination, precision collar fusing, single-needle side seams, and retail-ready flat-fold presentation.',
+      'Custom designed Corporate Wears manufactured in our Ajman factory.',
     highlights: [
-      '6-colorway cotton poplin & Oxford run',
-      'Custom woven neck & care labeling',
-      'Consistent collar & placket geometry',
-      'Flat-folded retail polybag finish',
+      'Suiting & Shirting',
+      'Trousers',
+      'Skirts',
+      'Polo T Shirt',
     ],
   },
   {
     id: 'proj-2',
-    category: 'Knitwear',
-    badge: 'Knitwear',
-    title: 'Combed Cotton Essentials & Pique Polos',
-    subtitle: 'Sample Collection • Direct-to-Consumer Brand',
-    image: product2,
+    category: 'Hotel & Hospitality',
+    badge: 'Hotel & Hospitality Uniform',
+    title: 'Hotel & Hospitality Uniform',
+    subtitle: 'NEW AL RAHA Uniforms',
+    image: hero2,
     description:
-      'Bio-washed 220 GSM jersey tees and 240 GSM pique polos developed with custom rib-knit collars and zero-torque seams.',
+      'Vest Coat, Shirts, Chef Caps, Chef Jackets, Chef Trouser, Apron, and Staff Uniform.',
     fullDescription:
-      'Developed custom-dyed combed cotton knitwear engineered for soft hand-feel and minimal post-wash shrinkage across XS–3XL size grading.',
+      'Hotels & Restaurants Uniform and Hospitality Uniform range manufactured in our factory.',
     highlights: [
-      'Bio-washed combed cotton jersey & pique',
-      'Color-matched flat-knit collar ribs',
-      'Pre-production wash & shrinkage test',
-      'Ratio-sorted master carton packing',
+      'Vest Coat & Shirts',
+      'Chef Caps & Chef Jackets',
+      'Chef Trouser & Apron',
+      'Staff Uniform',
     ],
   },
   {
     id: 'proj-3',
-    category: 'Corporate Uniforms',
-    badge: 'Corporate Uniforms',
-    title: 'Enterprise & Hospitality Uniform Program',
-    subtitle: 'Sample Program • Corporate Apparel',
-    image: hero1,
+    category: 'Medical Uniform',
+    badge: 'Medical Uniform',
+    title: 'Medical Uniform',
+    subtitle: 'NEW AL RAHA Uniforms',
+    image: productMedical,
     description:
-      'Coordinated woven dress shirts and breathable polo uniforms tailored for multi-branch corporate teams.',
+      'Scrub Suit, Nurse Uniform, Lab Coat, and Patient Uniform.',
     fullDescription:
-      'Delivered comfortable, easy-care corporate uniforms featuring subtle tonal embroidery, reinforced collar stands, and structured size-set trials prior to bulk dispatch.',
+      'Medical Uniform range inspected at semi-finished and finished stages for 100% defect-free quality.',
     highlights: [
-      'Easy-care breathable cotton-poly blends',
-      'High-density crest embroidery',
-      'Tailored men’s & women’s size blocks',
-      'Branch-wise labeled carton dispatch',
+      'Scrub Suit',
+      'Nurse Uniform',
+      'Lab Coat',
+      'Patient Uniform',
     ],
   },
   {
     id: 'proj-4',
-    category: 'Outerwear',
-    badge: 'Outerwear',
-    title: 'Heavy Twill Work Jackets & Chinos',
-    subtitle: 'Sample Collection • Utility & Casualwear',
-    image: product3,
+    category: 'School Uniform',
+    badge: 'School Uniform',
+    title: 'School Uniform',
+    subtitle: 'NEW AL RAHA Uniforms',
+    image: productSchool,
     description:
-      'Structured twill chore jackets and enzyme-washed trousers crafted with triple-stitched seams and custom hardware.',
+      "Polo's Shirts - Blazers, Trouser - Shorts & Skirts.",
     fullDescription:
-      'Manufactured utility-inspired outerwear and bottoms using heavy brushed twill and durable metal closures, finished with enzyme softening for immediate wear comfort.',
+      'School Uniform collection manufactured in our Ajman factory.',
     highlights: [
-      'Heavyweight brushed cotton twill',
-      'Bar-tacked pocket & stress points',
-      'Enzyme garment-wash softening',
-      'Custom snap & zipper branding',
+      "Polo's Shirts",
+      'Blazers',
+      'Trouser',
+      'Shorts & Skirts',
     ],
   },
   {
     id: 'proj-5',
-    category: 'Woven Wear',
-    badge: 'Pattern & Sampling',
-    title: 'Seasonal Fit & Pattern Development Studio',
-    subtitle: 'Sample Engagement • Tech Pack Execution',
-    image: hero2,
+    category: 'Industrial & Security',
+    badge: 'Industrial & Security Uniform',
+    title: 'Industrial & Security Uniform',
+    subtitle: 'NEW AL RAHA Uniforms',
+    image: hero3,
     description:
-      'Rapid 24-style seasonal pattern drafting, muslin draping, and fabric swatch curation for an upcoming apparel launch.',
+      'Custom made industrial uniforms for women & men and security uniforms with security accessories.',
     fullDescription:
-      'Converted initial moodboards and measurement charts into production-ready digital patterns, fabric trim cards, and approved fit samples.',
+      'Industrial Uniform and Security Uniform items including Coverall, Boiler Suit, Safety Jackets, Safety Vest, Safety Hat, Safety Shoes, Safety Socks, Safety Belt, Pilot Shirt, Security Shirt, Trouser, and Viper Security Jacket.',
     highlights: [
-      'Complete BOM & trim card assembly',
-      'Multi-round fit sample refinement',
-      'Graded size-spec documentation',
-      'Smooth handoff to cutting floor',
+      'Coverall, Red Coverall, Boiler Suit & Oil and Waterproof Suit',
+      'Safety Jackets, Safety Vest, Safety Hat, Safety Shoes, Safety Socks & Safety Belt',
+      'Pilot Shirt, Security Shirt, Trouser & Security Vest',
+      'Viper Security Jacket & Security Accessories',
     ],
   },
   {
     id: 'proj-6',
-    category: 'Knitwear',
-    badge: 'Production & QA',
-    title: 'Scalable Line Stitching & Quality Inspection',
-    subtitle: 'Sample Engagement • Manufacturing & QA',
-    image: hero3,
+    category: 'Corporate Wear',
+    badge: 'Embroidery & Printing',
+    title: 'Computerized Embroidery & Screen Printing',
+    subtitle: 'NEW AL RAHA Uniforms',
+    image: hero4,
     description:
-      'Structured multi-line garment stitching paired with inline measurement checks and clean batch-level quality control.',
+      'Silk Screen Printing, Computerized Embroidery (1,000 pcs/day), Printing Machines (1,500 pcs/day), and DTF Printing.',
     fullDescription:
-      'Executed organized cutting-to-stitching line balancing, inline seam verification, and ratio-sorted packing for consistent retail-ready deliveries.',
+      'In-house Silk Screening, Computerized Embroidery, and DTF Printing services.',
     highlights: [
-      'Inline seam & stitch-density audits',
-      'Organized batch color & size tracking',
-      'SKU barcode & size sticker accuracy',
-      'Moisture-barrier export cartons',
+      'Computerized Embroidery (1,000 pcs/day)',
+      'Printing Machines (1,500 pcs/day)',
+      'Silk Screen Printing',
+      'DTF Printing',
     ],
   },
 ];
 
-// Sample testimonial cards — replace with verified Vaganian buyer reviews when available
-export const testimonialsData = [
-  {
-    id: 't-1',
-    quote:
-      'The pattern accuracy and collar finishing on our woven shirt run were spot-on from the very first fit sample. Communication with the merchandising desk stayed clear throughout production.',
-    author: 'Aarav Mehta',
-    designation: 'Apparel Buyer — Sample Retail Label',
-    project: 'Woven Shirting Production',
-  },
-  {
-    id: 't-2',
-    quote:
-      'Vaganian handled our combed cotton polo and tee capsule seamlessly—from shade-matched ribbing to clean embroidery and tidy carton sorting.',
-    author: 'Priya Nair',
-    designation: 'Sourcing Manager — Sample Lifestyle Brand',
-    project: 'Knitwear & Polo Capsule',
-  },
-  {
-    id: 't-3',
-    quote:
-      'Our corporate staff uniforms arrived cleanly pressed, accurately sized, and durable enough for everyday wear. A dependable garments manufacturing partner.',
-    author: 'Rohan Kapoor',
-    designation: 'Operations Lead — Sample Hospitality Group',
-    project: 'Corporate Uniform Program',
-  },
-  {
-    id: 't-4',
-    quote:
-      'Having fabric sourcing, sampling, stitching, and final finishing coordinated under one team saved us weeks of follow-up across multiple vendors.',
-    author: 'Neha Sharma',
-    designation: 'Founder — Sample Menswear Studio',
-    project: 'Private Label Outerwear',
-  },
+// Client names exactly from Page 11 ("Our Clients") of the PDF
+export const clientsList = [
+  'NESTO',
+  'al dhafra paper manufacturing',
+  'MARK & SAVE',
+  'ECC',
+  'Al Ain Mills',
+  'Ajman Independent Studios L.L.C.',
+  'Al Murad Mall',
+  'AIR WIN SHIPPING L.L.C.',
+  'union paper mills',
+  'EQUIPTEC',
+  'M.A.H.Y. KHOORY & CO.',
+  'ChickQueen',
+  'VET PLUS',
+  'MZ',
+  'AL-BAHAR CAT',
+  'ZUHAL',
+  'MODERN',
+  'Green Arabia',
+  'Chicking',
+  'alkhalij enterprises LLC',
 ];
 
 export const galleryImages = [
   {
     id: 'g-1',
     src: hero1,
-    title: 'Vaganian Apparel Showroom',
-    category: 'Showroom',
-    caption: 'Tailored garments displayed in our contemporary showroom space.',
+    title: 'NEW AL RAHA Uniforms',
+    category: 'Overview',
+    caption: 'Corporate, Hospitality, Medical, School, Industrial & Security Uniforms.',
   },
   {
     id: 'g-2',
     src: hero2,
-    title: 'Pattern & Textile Studio',
-    category: 'Design Studio',
-    caption: 'Cutting tables, fabric swatch rolls, and pattern-making workspace.',
+    title: 'Hotel & Hospitality Uniform',
+    category: 'Hospitality',
+    caption: 'Vest Coat, Shirts, Chef Caps, Chef Jackets, Chef Trouser, Apron & Staff Uniform.',
   },
   {
     id: 'g-3',
     src: hero3,
-    title: 'Precision Stitching Floor',
-    category: 'Manufacturing',
-    caption: 'Aligned industrial sewing lines built for consistent stitch quality.',
+    title: 'Industrial & Security Uniform',
+    category: 'Industrial & Security',
+    caption: 'Custom made industrial uniforms for women & men and security uniforms.',
   },
   {
     id: 'g-4',
     src: hero4,
-    title: 'Merchandising & Sample Review',
-    category: 'Team',
-    caption: 'Apparel specialists reviewing fabric swatches, blazers, and tech packs.',
+    title: 'Silk Screen, Embroidery & DTF Printing',
+    category: 'Printing & Embroidery',
+    caption: '1,000 pcs/day embroidery capacity & 1,500 pcs/day printing capacity.',
   },
   {
     id: 'g-5',
-    src: product1,
-    title: 'Tailored Woven Shirts',
-    category: 'Woven Wear',
-    caption: 'Crisp cotton poplin and Oxford shirts ready for private-label branding.',
+    src: hero5,
+    title: 'Ajman Factory',
+    category: 'In-House Capacity',
+    caption: 'Factory in Ajman with manpower of 25 and 25,000–50,000 pieces monthly capacity.',
   },
   {
     id: 'g-6',
-    src: product2,
-    title: 'Combed Cotton Knitwear',
-    category: 'Knitwear',
-    caption: 'Folded cotton apparel batches organized for quality inspection.',
+    src: productHospitality,
+    title: 'Chef Jackets, Vest Coats & Aprons',
+    category: 'Hospitality',
+    caption: 'Chef Jackets, Chef Caps, Chef Trouser, Vest Coat, Shirts & Apron.',
   },
   {
     id: 'g-7',
-    src: product3,
-    title: 'Tailored Outerwear & Forms',
-    category: 'Outerwear',
-    caption: 'Structured coats, blazers, and jackets fitted on studio dress forms.',
+    src: productMedical,
+    title: 'Medical Uniform',
+    category: 'Medical',
+    caption: 'Scrub Suit, Nurse Uniform, Lab Coat & Patient Uniform.',
   },
   {
     id: 'g-8',
-    src: hero2,
-    title: 'Fabric Swatch Archive',
-    category: 'Sourcing',
-    caption: 'Curated woven and knit fabric rolls in our pattern development studio.',
+    src: productSchool,
+    title: 'School Uniform',
+    category: 'School',
+    caption: "Polo's Shirts, Blazers, Trouser, Shorts & Skirts.",
+  },
+  {
+    id: 'g-9',
+    src: productIndustrial,
+    title: 'Industrial Uniform & Safety Gear',
+    category: 'Industrial',
+    caption: 'Coverall, Boiler Suit, Safety Jackets, Safety Vest, Safety Hat & Safety Shoes.',
+  },
+  {
+    id: 'g-10',
+    src: productCorporate,
+    title: 'Corporate Wear',
+    category: 'Corporate',
+    caption: 'Suiting & Shirting, Trousers, Skirts & Polo T Shirt.',
+  },
+  {
+    id: 'g-11',
+    src: studioImg,
+    title: 'Design & Pattern Making',
+    category: 'Manufacturing Flow',
+    caption: 'Design, Pattern Making, Fit Sample Making, Grading & Marker Making.',
+  },
+  {
+    id: 'g-12',
+    src: productBatches,
+    title: 'Cutting Parts Sorting & Packing',
+    category: 'Manufacturing Flow',
+    caption: 'Cutting Parts Sorting or Bundling, Sewing, Inspection & Packing.',
   },
 ];

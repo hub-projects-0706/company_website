@@ -52,7 +52,7 @@ export default function DetailModal({ item, onClose, onInquire }) {
             />
             <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent" />
             {item.badge && (
-              <span className="absolute bottom-4 left-6 px-3 py-1 rounded-full text-xs font-semibold bg-blue-600 text-white shadow">
+              <span className="absolute bottom-4 left-6 px-3 py-1 rounded-full text-xs font-semibold bg-orange-600 text-white shadow">
                 {item.badge}
               </span>
             )}
@@ -61,7 +61,7 @@ export default function DetailModal({ item, onClose, onInquire }) {
 
         <div className="p-6 sm:p-8">
           {!item.image && item.badge && (
-            <span className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-blue-50 text-blue-700 border border-blue-200 mb-3">
+            <span className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-orange-50 text-orange-700 border border-orange-200 mb-3">
               {item.badge}
             </span>
           )}
@@ -72,7 +72,7 @@ export default function DetailModal({ item, onClose, onInquire }) {
             {item.title}
           </h3>
           {item.subtitle && (
-            <p className="mt-1 text-sm font-medium text-blue-700">
+            <p className="mt-1 text-sm font-medium text-orange-700">
               {item.subtitle}
             </p>
           )}
@@ -84,7 +84,7 @@ export default function DetailModal({ item, onClose, onInquire }) {
           {item.highlights && item.highlights.length > 0 && (
             <div className="mt-6">
               <h4 className="text-sm font-semibold uppercase tracking-wider text-slate-900 mb-3">
-                Key Specifications &amp; Deliverables
+                Garment Range &amp; Specifications
               </h4>
               <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                 {item.highlights.map((point, idx) => (
@@ -92,7 +92,7 @@ export default function DetailModal({ item, onClose, onInquire }) {
                     key={idx}
                     className="flex items-start gap-2.5 text-sm text-slate-700 bg-slate-50 p-2.5 rounded-lg border border-slate-100"
                   >
-                    <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-orange-600 shrink-0 mt-0.5" />
                     <span>{point}</span>
                   </li>
                 ))}
@@ -114,9 +114,9 @@ export default function DetailModal({ item, onClose, onInquire }) {
                 onInquire(item.title);
                 onClose();
               }}
-              className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl bg-blue-600 text-white font-semibold hover:bg-blue-700 shadow-lg shadow-blue-600/20 transition-all cursor-pointer"
+              className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl bg-orange-600 text-white font-semibold hover:bg-orange-700 shadow-lg shadow-orange-600/20 transition-all cursor-pointer"
             >
-              <span>Request Consultation</span>
+              <span>Request Quotation</span>
               <ArrowRight className="w-4 h-4" />
             </button>
           </div>
